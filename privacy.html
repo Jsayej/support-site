@@ -569,7 +569,7 @@ p{ margin:0 0 1em; color:var(--ink-70); }
 
       <div class="legal-body">
         <div class="callout">
-          <strong>Effective date:</strong> November 15, 2026 &nbsp;·&nbsp;
+          <strong>Effective date:</strong> December 18, 2026 &nbsp;·&nbsp;
           <strong>Entity:</strong> Pal Deep Sense LLC, operating as PalCandy, 751 Merrick Road, Baldwin, New York 11510, United States
         </div>
 
@@ -582,7 +582,7 @@ p{ margin:0 0 1em; color:var(--ink-70); }
             <li><strong>Orders and transaction records</strong> — the products you order, order notes, coupons, delivery option and fees, taxes, invoices, statements, payment method and payment status.</li>
             <li><strong>Payment information</strong> — see <a href="#payments">Card payments &amp; saved cards</a> below.</li>
             <li><strong>Content you add in the app</strong> — your favourite products and the product reviews and ratings you write.</li>
-            <li><strong>In-app notifications</strong> — account and order messages that we show to you inside the app.</li>
+            <li><strong>In-app notifications</strong> — account and order messages that we show to you inside the app. If you allow push notifications, a device registration (token) is stored for your login so we can deliver them through Google Firebase Cloud Messaging (Android) or Apple's push notification service (iOS). You can turn push notifications off at any time in your device settings.</li>
             <li><strong>Information you send us</strong> — what you include when you contact us by email, by phone or through the contact form on this website.</li>
           </ul>
           <p>Apart from the Stripe payment software described in the card payments section below, the app does not use analytics or advertising tools, does not track you across other companies' apps or websites, and does not collect your location.</p>
@@ -631,20 +631,30 @@ p{ margin:0 0 1em; color:var(--ink-70); }
             <li><strong>Delivering your orders</strong> — with logistics agents to coordinate storage and shipping</li>
             <li><strong>Processing card payments</strong> — through our payment provider, Stripe</li>
             <li><strong>Using service providers</strong> — such as the hosting, database and form providers that store or process data on our behalf to run the app and this website</li>
+            <li><strong>Delivering notifications</strong> — through Google Firebase Cloud Messaging and Apple's push notification service, which receive your device registration token and the notification so it can reach your device</li>
             <li><strong>Required by law</strong> — when compelled by law, regulation or legal process (for example, tax audits)</li>
           </ul>
         </section>
 
         <section id="website">
           <h2>6. This website</h2>
-          <p>This website does not use analytics or advertising cookies. When you send the contact form, the details you enter (such as your name, business name, email address, phone number and message) are delivered to us through our form provider, Web3Forms. The website loads its fonts from Google Fonts, and its hosting provider may record technical information such as your IP address and browser type in standard server logs.</p>
+          <p>This website does not use analytics or advertising cookies. When you send the contact form, the details you enter (such as your name, business name, email address, phone number and message) are delivered to us through our form provider, Web3Forms. The website loads its fonts from Google Fonts, and its hosting provider may record technical information such as your IP address and browser type in standard server logs. Some pages load scripts from third-party content delivery networks: the home page loads a QR-code library from cdnjs, and the password-reset page loads a library from jsDelivr. These services may receive your IP address and browser type when the page loads.</p>
         </section>
 
         <section id="retention">
           <h2>7. Data retention &amp; account deletion</h2>
-          <p>You can delete your account from within the app. When you delete your account, we remove or de-identify your personal account information (including your login, contact details, profile details and profile photos), remove your favourites, reviews and in-app notifications, and deactivate your access and membership.</p>
-          <p>If you are the last person with access to your business account, the cards saved for it are removed and can no longer be used.</p>
-          <p>For business record-keeping, we keep historical business and accounting records, such as orders, invoices, payments, statements, membership history and coupon redemptions, together with the business's legal name, Employer Identification Number (EIN), address and tax certificate. These records are used only for business and accounting purposes. Messages you send us are kept only as long as needed to respond.</p>
+          <p>You can delete your account from within the app (Account → Profile → Profile &amp; contact details → Danger zone → Delete Account). If you can't access the app, email <a href="mailto:info@paldeepsense.com">info@paldeepsense.com</a>; we verify the request before taking any action, and an email does not by itself delete an account. See <a href="delete-account.html">Delete your account</a> for the full steps. Deletion takes effect immediately once it completes and can't be undone. It can be blocked by an outstanding balance, a card payment still in progress, an account type that can't be deleted from the app, or a temporary problem; in those cases please contact us.</p>
+          <p>When your login is deleted, we remove or de-identify your personal account information (including your name, contact details, profile details, address, date of birth and nickname where provided), remove your profile photos, favourites and reviews, remove the push notification registrations for your login's devices, and deactivate your access. Your login is anonymized and deactivated rather than physically removed from our authentication system.</p>
+          <p>If you are the last person with access to your business account, we also clear the business's contact details, deactivate its approval, end its Delivery Membership immediately (with no refund), remove its saved cards so they can no longer be used, delete its in-app notifications and cancel its pending push notifications. If other authorized people still have access, the business's membership, saved cards, notifications and contact and access details remain in place for them, as applicable.</p>
+          <p>We keep:</p>
+          <ul>
+            <li>the business's legal name, Employer Identification Number (EIN), address and tax or resale certificate, for business and accounting purposes;</li>
+            <li>orders, invoices, payments, statements, membership history and coupon redemptions, as business, transaction and accounting records;</li>
+            <li>saved-card history, with the payment-method record marked as removed, as part of payment history;</li>
+            <li>the Stripe Customer record, with saved cards detached, for payment processing, payment history and related business purposes;</li>
+            <li>the anonymized login record, for security, account integrity and audit purposes, as applicable.</li>
+          </ul>
+          <p>Messages you send us are kept only as long as needed to respond.</p>
         </section>
 
         <section id="security">
@@ -654,7 +664,7 @@ p{ margin:0 0 1em; color:var(--ink-70); }
 
         <section id="rights">
           <h2>9. Your rights</h2>
-          <p>You can review and update your profile and business information in the app, request a copy of your transaction history and invoices, and delete your account from within the app. Depending on where you're located, you may have other rights over your personal information. To make a request, contact us using the details below.</p>
+          <p>You can review and update your profile and business information in the app, request a copy of your transaction history and invoices, and delete your account from within the app or, if you can't access the app, by emailing us (see <a href="delete-account.html">Delete your account</a>). Depending on where you're located, you may have other rights over your personal information. To make a request, contact us using the details below.</p>
         </section>
 
         <section id="children">
@@ -673,6 +683,7 @@ p{ margin:0 0 1em; color:var(--ink-70); }
           <ul>
             <li>Email: <a href="mailto:info@paldeepsense.com">info@paldeepsense.com</a></li>
             <li>Or use our <a href="contact.html">contact form</a></li>
+            <li>Account deletion: see <a href="delete-account.html">Delete your account</a></li>
           </ul>
         </section>
       </div>
@@ -698,6 +709,7 @@ p{ margin:0 0 1em; color:var(--ink-70); }
           <li><a href="index.html#app">App</a></li>
           <li><a href="contact.html">Contact</a></li>
           <li><a href="privacy.html">Privacy policy</a></li>
+          <li><a href="delete-account.html">Delete account</a></li>
         </ul>
       </div>
       <div>
