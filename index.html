@@ -386,7 +386,7 @@ p{ margin:0 0 1em; color:var(--ink-70); }
 }
 .app-qr h4{
   font-family:var(--display); text-transform:uppercase;
-  letter-spacing:.04em; font-size:1rem; margin:0;
+  letter-spacing:.04em; font-size:1rem; margin:0; color:#fff;
 }
 .app-qr p{ color:rgba(255,255,255,.7); font-size:.85rem; margin:0; max-width:26ch; }
 .store-badge{
@@ -400,6 +400,32 @@ p{ margin:0 0 1em; color:var(--ink-70); }
 .store-badge:hover,.store-badge:focus-visible{ color:#fff; border-color:#fff; }
 @media (max-width:820px){
   .app-panel{ grid-template-columns:1fr; }
+}
+
+/* App Store + Google Play, side by side */
+.app-panel.has-stores{ grid-template-columns:minmax(0,1fr) minmax(0,600px); }
+.app-stores{
+  background:var(--steel-d); padding:48px 28px;
+  display:grid; grid-template-columns:repeat(2,minmax(0,1fr));
+  grid-template-rows:repeat(4,auto); align-content:center; gap:16px 24px;
+}
+.app-stores .app-qr{ padding:0; justify-content:flex-start; }
+@supports (grid-template-rows:subgrid){
+  .app-stores .app-qr{
+    display:grid; grid-row:span 4; grid-template-rows:subgrid;
+    justify-content:stretch; justify-items:center; align-items:center;
+  }
+  .app-stores .app-qr p{ align-self:start; }
+}
+.qr-frame-play{ width:244px; height:auto; padding:2px; max-width:100%; }
+.qr-frame-play img{ width:240px; height:auto; }
+@media (max-width:1080px){
+  .app-panel.has-stores{ grid-template-columns:minmax(0,1fr); }
+}
+@media (max-width:620px){
+  .app-stores{ grid-template-columns:minmax(0,1fr); grid-template-rows:none; row-gap:48px; }
+  .app-stores .app-qr{ display:flex; grid-row:auto; }
+  .app-stores .app-qr p{ align-self:auto; }
 }
 
 /* ---------- CTA band ---------- */
@@ -701,7 +727,7 @@ p{ margin:0 0 1em; color:var(--ink-70); }
   <!-- APP / QR -->
   <section class="app-section" id="app">
     <div class="wrap">
-      <div class="app-panel" data-reveal>
+      <div class="app-panel has-stores" data-reveal>
         <div class="app-copy">
           <p class="eyebrow">PalCandy App</p>
           <h2>Reorder from the floor, not the office.</h2>
@@ -713,6 +739,7 @@ p{ margin:0 0 1em; color:var(--ink-70); }
             <li>One login for your whole account</li>
           </ul>
         </div>
+        <div class="app-stores">
         <div class="app-qr">
           <div class="qr-frame">
             <div id="appQrCode" aria-hidden="true"></div>
@@ -723,6 +750,18 @@ p{ margin:0 0 1em; color:var(--ink-70); }
             <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M16.36 1.43c0 1.14-.46 2.2-1.2 2.98-.8.86-2.06 1.52-3.1 1.44-.13-1.1.43-2.24 1.2-3.02.82-.85 2.2-1.47 3.1-1.4zM20.4 17.2c-.55 1.27-.82 1.84-1.53 2.96-1 1.55-2.4 3.48-4.13 3.5-1.54.02-1.94-1-4.02-.99-2.08.01-2.52 1.01-4.06.99-1.74-.02-3.06-1.76-4.06-3.3C-.5 15.9-.02 10.35 2.4 7.5c1.2-1.4 2.98-2.28 4.7-2.25 1.5.03 2.13 1 3.9 1s2.36-1 4.06-.98c1.44.02 2.98.62 4.06 1.98-3.58 2.03-3 6.98 1.28 9.95z"/></svg>
             Download on the App Store
           </a>
+        </div>
+        <div class="app-qr">
+          <div class="qr-frame qr-frame-play">
+            <img src="google-play-qr.svg" width="240" height="240" alt="QR code that opens Palcandy Wholesale on Google Play">
+          </div>
+          <h4>Scan to download</h4>
+          <p>Scan with your phone camera to open Palcandy Wholesale on Google Play.</p>
+          <a class="store-badge" href="https://play.google.com/store/apps/details?id=com.palcandy.app" target="_blank" rel="noopener" aria-label="Get it on Google Play: Palcandy Wholesale (opens in a new tab)">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M10 3h4v8h5l-7 7-7-7h5zM4 19h16v2H4z"/></svg>
+            Get it on Google Play
+          </a>
+        </div>
         </div>
       </div>
     </div>
