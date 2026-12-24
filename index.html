@@ -369,11 +369,11 @@ p{ margin:0 0 1em; color:var(--ink-70); }
   gap:16px; position:relative;
 }
 .qr-frame{
-  background:#fff; padding:14px; border-radius:2px;
-  position:relative; width:168px; height:168px;
+  background:#fff; padding:20px; border-radius:2px;
+  position:relative; width:244px; max-width:100%; aspect-ratio:1;
   display:flex; align-items:center; justify-content:center;
 }
-#appQrCode{ width:140px; height:140px; }
+#appQrCode{ width:204px; max-width:100%; }
 .qr-badge{
   position:absolute; inset:0; margin:auto;
   width:fit-content; height:fit-content;
@@ -417,7 +417,7 @@ p{ margin:0 0 1em; color:var(--ink-70); }
   }
   .app-stores .app-qr p{ align-self:start; }
 }
-.qr-frame-play{ width:244px; height:auto; padding:2px; max-width:100%; }
+.qr-frame-play{ padding:2px; } /* the SVG already includes its white margin */
 .qr-frame-play img{ width:240px; height:auto; }
 @media (max-width:1080px){
   .app-panel.has-stores{ grid-template-columns:minmax(0,1fr); }
@@ -875,8 +875,8 @@ document.addEventListener("DOMContentLoaded", function () {
     var APP_STORE_URL = "https://apps.apple.com/us/app/id6835118729"; // PalCandy on the US App Store
     new QRCode(qrTarget, {
       text: APP_STORE_URL,
-      width: 140,
-      height: 140,
+      width: 204,
+      height: 204,
       colorDark: "#1B1F1D",
       colorLight: "#ffffff",
       correctLevel: QRCode.CorrectLevel.M,
